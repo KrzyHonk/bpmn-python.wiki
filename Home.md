@@ -3,6 +3,9 @@
 ## Project description
 This project is focused on creating a Python library, that allows to import/export BPMN diagram (as an XML file) and provides a simple visualization capabilities. In addition, this library provides methods to manually create a BPMN process using Python.
 
+## Subpages
+
+
 ## Project structure
 * bpmn_python - main module of project, includes all source code
 * tests - unit tests for package
@@ -21,4 +24,5 @@ Make sure you have installed required external libraries:
 * NetworkX,
 * Matplotlib,
 * PyDotPlus.
+
 Also, make sure you have installed Graphviz on your computer and set up all required system enviroment variables. You can find instructions on Graphviz webpage.
