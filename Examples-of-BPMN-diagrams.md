@@ -10,7 +10,7 @@ Same example as described before, but this one example was created using bpmn.io
 
 ### Complex examples
 * Signavio BPMN Editor (file: signavio-complex-example.bpmn)  
-More complex example, which uses different types of gateways and events. Diagram was created in Signavio BPMN Editor.  
+More complex example, which uses different types of gateways and events. Diagram was created in Signavio BPMN Editor.
 ![signavio-complex-example](https://github.com/KrzyHonk/bpmn-python/blob/master/docs/image/signavio-complex-example.png)
 * bpmn.io (Camunda library implementation) (file: camunda-complex-example.bpmn)
 Same example as described before, but this one example was created using bpmn.io.
