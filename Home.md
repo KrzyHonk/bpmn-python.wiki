@@ -5,6 +5,7 @@ This project is focused on creating a Python library, that allows to import/expo
 
 ## Subpages
 [Project overview](Project overview)  
-[Tutorial. Examples of usage.](Tutorial. Examples of usage.)
+[Tutorial](Tutorial)
+[Examples of BPMN diagrams](Examples of BPMN diagrams)
 
 
