@@ -5,4 +5,7 @@ This project is focused on creating a Python library, that allows to import/expo
 
 ## Subpages
 
+[Tutorial. Examples of usage.](#Tutorial. Examples of usage.)
+[Tutorial. Examples of usage.](#Tutorial. Examples of usage.)
+
 
