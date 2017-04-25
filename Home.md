@@ -7,7 +7,7 @@ This project is focused on creating a Python library, that allows to import/expo
 
 [Project overview](Project_overview)  
 [Tutorial](Tutorial)  
-[Examples of BPMN diagrams](Examples_of_BPMN_diagrams)
-[Complexity Metrics for Business Process Models](Complexity_Metrics_for_Business_Process_Models)
+[Examples of BPMN diagrams](Examples_of_BPMN_diagrams)  
+[Square Complexity Metrics for Business Process Models](Square_Complexity_Metrics_for_Business_Process_Models)
 
 
