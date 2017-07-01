@@ -44,8 +44,7 @@ Full example can be found in file _manually-generated-simple-diagram.py_, includ
 Visualization of generated diagram (using bpmn.io):  
 ![manual-simple](https://github.com/KrzyHonk/bpmn-python/blob/master/docs/image/manual-simple.png)  
 #### Important notes
-* This is not a pure effect of importing genereated XML file into editor. Since we don't have a refined layouting algorithm, all of the elements are entangled and actual diagram looks like a mess. **We present this example to show correctness of generated process. Generation of diagram interchange data isn't working yet**,
-* Even thougt validation of this example against shema returns positive outcome, Signavio BPMN Editor do not imports the generated file. The resulting error states that this is not na correct BPMN 2.0 XML file. Source of this is unknown.
+* This is not a pure effect of importing generated XML file into editor. Since we don't have a refined layouting algorithm, all of the elements are entangled and actual diagram looks like a mess. **We present this example to show correctness of generated process. Generation of diagram interchange data isn't working yet**.
 
 ### Complex example
 A more complex example includes additional subprocess element and all three types of gateways handled by the package (inclusive, exclusive, parallel).  
