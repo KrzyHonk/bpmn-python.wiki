@@ -101,6 +101,6 @@ visualizer.visualize_diagram(bpmn_graph)
 visualizer.bpmn_diagram_to_dot_file(bpmn_graph, self.output_directory + self.output_dot_file)
 visualizer.bpmn_diagram_to_png(bpmn_graph, self.output_directory + self.output_png_file)
 ```
-Full example can be found in file _manually-generated-complex-diagram.py_, included in tests directory.  
+Full example can be found in file _manually_generated_complex_diagram.py_, included in tests directory.  
 Visualization of generated diagram (using bpmn.io):  
 ![manual-complex](https://github.com/KrzyHonk/bpmn-python/blob/master/docs/image/manual-complex.png)  
